@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #ff5f6d, #ffc371);
+    color: #fff;
+    text-align: center;
+  }
+  
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem;
+  }
+  
+  input[type="text"] {
+    padding: 0.7rem;
+    width: 70%;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+  }
+  
+  .pokemon-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+  
+  .card {
+    background: white;
+    color: black;
+    border-radius: 10px;
+    padding: 1rem;
+    width: 150px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  }
+  
+  .card img {
+    width: 80px;
+  }
+  
